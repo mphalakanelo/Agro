@@ -1,0 +1,257 @@
+/* Registred businesses  */
+p.col-md-8{
+    width: 564px;
+    height: 53px;
+    margin: 38px 393px 5px 678px;
+    font-family: HelveticaNeue;
+    font-size: 44px;
+    font-weight: bold;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 0.5;
+    letter-spacing: normal;
+    text-align: left;
+    color: #290453;
+}
+h2.col-md-8{
+    width: 379px;
+    height: 32px;
+    margin: 5px 485px 33px 771px;
+    font-family: HelveticaNeue;
+    font-size: 27px;
+    font-weight: bold;
+    font-stretch: normal;
+    font-style: italic;
+    line-height: 0.81;
+    letter-spacing: normal;
+    text-align: left;
+    color: #480990;
+}
+
+/*Registred businesses/most popular*/
+.shape{
+    width: 201px;
+    height: 182px;
+    margin: 0 15px 0 0;
+    padding: 77px 54px 77px 55px;
+    background-color: #c4d9ef;
+}
+
+.shape-card-text {
+
+    width: 140px;
+    height: 28px;
+    font-size: 20px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.21;
+    letter-spacing: normal;
+    text-align: center;
+    color: #212529;
+  }
+
+/*Newly registerd*/
+.card-th{
+    height: 70px;
+    border-radius: 17px;
+    box-shadow: 0 3px 6px 0 rgba(0, 0, 0, 0.16);
+    background-color: #3e4b5b
+}
+
+/*styling the company boxes*/
+.card-border{
+    height: 200px;
+    border-radius: 17px;
+    box-shadow: 0 3px 6px 0 rgba(0, 0, 0, 0.16);
+}
+
+#title{
+    line-height: 1;
+}
+
+#display-ct{
+    background-color: #c4d9ef;
+  }
+
+
+#display-ct2 {
+    background-color: #d4b8f4;
+}
+
+#Search-Result-Profile{
+    width: 1920px;
+    height: 2779px;
+    background-color: #ffffff;
+}
+
+.Rectangle-14 {
+    width: 706px;
+    height: 400px;
+    margin: 12px 4px 29.5px;
+    padding: 5px 70.3px 43px 43px;
+    background-color: #edecf0;
+}
+
+
+
+.InputBase {
+    width: 45%;
+    height: 43px;
+    margin: 0 40.9px 9px 0;
+    border-radius: 5px;
+    border: solid 1px #727176;
+    background-color: #ffffff;
+  }
+
+  .InputBase2 {
+    width: 65%;
+    height: 110.6px;
+    margin: 19px 40.9px 9px 0;
+    border-radius: 5px;
+    border: solid 1px #727176;
+    background-color: #ffffff;
+  }
+  #submit {
+    width: 65%;
+    height: 43px;
+    margin: 14.4px 40.9px 0 0;
+    padding: 10px 265.1px 10px 266px;
+    border-radius: 5px;
+    background-color: #7111e0;
+  }
+  .reviewTest {
+    width: 41px;
+    height: 23px;
+    margin: 6px 16px 23px 40.9px;
+    line-height: 1.2;
+    color: #110344;
+  }
+
+  .full-star {
+    width: 22.3px;
+    height: 20.7px;
+    margin: 0 6.7px 0 0;
+    background-color: #7111e0;
+  }
+
+  .empty-star {
+    width: 22.3px;
+    height: 20.7px;
+    margin: 0 0 0 3.7px;
+    border: solid 1px #7111e0;
+  }
+
+
+  .user-logo {
+    width: 12%;
+    height: 64%;
+    margin: 25.5px 31px 13px 0;
+    padding: 35.4px 34.5px 34.5px 35.4px;
+    background-color: #480990;
+    border-bottom-left-radius: 100px;
+    border-top-right-radius: 100px;
+    border-bottom-right-radius: 100px;
+    border-top-left-radius: 100px;
+
+}
+.name-text {
+    margin: 8px 32px 8px 14px;
+    line-height: 1.22;
+    letter-spacing: normal;
+    text-align: left;
+    color: #110344;
+  }
+
+  .time {
+    width: 114px;
+    height: 21px;
+    margin: 10px 32.5px 15px 28px;
+    line-height: 1.22;
+    letter-spacing: normal;
+    text-align: left;
+    color: #727176;
+  }
+
+.review-text
+{
+    height: 48px;
+    margin: 7px 0 8.7px 16px;
+    line-height: 1.22;
+    letter-spacing: normal;
+    text-align: left;
+    color: #5c5b60;
+  }
+/* centering the letters of the cards*/
+.card-title{
+    width: 169px;
+    height: 18px;
+    margin: 13px 57px 11.9px 58px;
+    font-family: Poppins,sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.2; /*go back to line-height*/
+    letter-spacing: normal;
+    text-align: left;
+    color: #110344;
+}
+
+/*.card-text{
+    width: 169px;
+    height: 18px;
+    margin: 13px 57px 11.9px 58px;
+    font-family: Poppins,sans-serif;
+    font-size: 16px;
+    font-weight: normal;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.38;
+    letter-spacing: normal;
+    text-align: left;
+    color: #110344;
+}*/
+#fa-star{
+    width: 20.5px;
+    height: 19px;
+    color: #480990;
+}
+.star{
+    display: flex;
+    justify-content: center;
+}
+
+
+.subtitle{
+    letter-spacing: 0.2em;
+    font-weight: bold;
+    text-align: center;
+
+}
+/*covid alert styling
+
+/* #text{
+
+    height: 18px;
+    font-family: Poppins,sans-serif;
+    font-size: 16px;
+    font-weight: bold;
+    font-stretch: normal;
+    font-style: normal;
+    line-height: 1.38;
+    letter-spacing: normal;
+    text-align: center;
+    color: #0c0b0b;
+}
+.alert.close{
+    color: #390ed6;
+}
+.alert{
+    margin-top: 18px;
+    background-color: #f30a0a;
+
+}
+.container-fluid{
+    color: #f30a0a;
+}*/

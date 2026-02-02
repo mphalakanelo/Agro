@@ -1,0 +1,1 @@
+About <strong class="search-results-count"></strong>{{ $resultCount }} results in <strong class="search-results-time"></strong>{{ $end }} ms
